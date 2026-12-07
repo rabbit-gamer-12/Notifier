@@ -1,0 +1,24 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "modupdatenotifier"
+version = "1.0.0"
+displayName = "Mod Update Notifier"
+displayURL = "https://github.com/rabbit-gamer-12/Notifier"
+description = "Checks installed mods for compatible updates."
+
+[[dependencies.modupdatenotifier]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.modupdatenotifier]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "CLIENT"
